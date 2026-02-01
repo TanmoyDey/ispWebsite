@@ -1,0 +1,7 @@
+Baizid Online (BOL) Chatbot Deployment 
+Deployment Date: Sun 02/01/2026  2:05:47.47 
+Files: 
+index.html
+ai-chat.php
+config.php
+.htaccess

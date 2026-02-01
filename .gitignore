@@ -1,0 +1,60 @@
+# BOL — Baizid Online .gitignore
+
+# Local configuration (contains DB credentials and secrets)
+config.php
+
+# Cache and runtime (keep folder via .gitkeep)
+cache/*
+!cache/.gitkeep
+*.cache
+
+# Uploads (user-generated content; keep structure with .gitkeep if needed)
+uploads/logo/*
+uploads/hero/*
+uploads/client_logos/*
+uploads/offers/*
+uploads/ad_modal/*
+uploads/misc/*
+uploads/payment_icons/*
+!uploads/logo/.gitkeep
+!uploads/hero/.gitkeep
+!uploads/client_logos/.gitkeep
+!uploads/offers/.gitkeep
+!uploads/ad_modal/.gitkeep
+!uploads/misc/.gitkeep
+!uploads/payment_icons/.gitkeep
+
+# Logs and temp
+*.log
+logs/
+tmp/
+temp/
+cbot/chat_logs.txt
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+*.pem
+
+# IDE and OS
+.idea/
+.vscode/
+*.sublime-*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Composer (if used later)
+/vendor/
+composer.lock
+
+# Node (if used later)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Build and backup (optional)
+*.bak
+*.swp
+*~

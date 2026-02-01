@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বাইজিদ অনলাইন | সেরা ইন্টারনেট সেবা</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-50">
+
+    <nav class="bg-blue-900 p-4 text-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <div>
+                <h1 class="text-2xl md:text-3xl font-bold text-yellow-400 leading-tight">বায়েজিদ অনলাইন</h1>
+                <p class="text-[10px] text-blue-200">চট্টগ্রামের নম্বর ১ হাইস্পীড ইন্টারনেট</p>
+            </div>
+            <ul class="hidden lg:flex space-x-6 items-center font-semibold">
+                <li><a href="index.html" class="hover:text-yellow-300 transition">হোম</a></li>
+                <li><a href="package.html" class="hover:text-yellow-300 transition">প্যাকেজসমূহ</a></li>
+                <li><a href="about.html" class="hover:text-yellow-300 transition">আমাদের সম্পর্কে</a></li>
+                <li><a href="contact.html" class="hover:text-yellow-300 transition">যোগাযোগ</a></li>
+                <li><a href="#" class="bg-red-600 px-4 py-2 rounded-lg hover:bg-red-700 transition">বিল পেমেন্ট</a></li>
+                <li><a href="#" class="bg-yellow-500 text-blue-900 px-4 py-2 rounded-lg hover:bg-white transition shadow-md">ক্লায়েন্ট পোর্টাল</a></li>
+            </ul>
+            <button id="menu-btn" class="lg:hidden text-3xl focus:outline-none text-yellow-400">☰</button>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden flex flex-col bg-blue-950 absolute top-full left-0 w-full p-6 space-y-4 shadow-2xl border-t border-blue-800">
+            <a href="#" class="text-lg border-b border-blue-800 pb-2">হোম</a>
+            <a href="#packages" class="text-lg border-b border-blue-800 pb-2">প্যাকেজসমূহ</a>
+            <a href="#contact" class="text-lg border-b border-blue-800 pb-2">যোগাযোগ</a>
+            <div class="flex flex-col space-y-3 pt-2">
+                <a href="#" class="bg-red-600 text-center py-3 rounded-lg font-bold">বিল পেমেন্ট</a>
+                <a href="#" class="bg-yellow-500 text-blue-900 text-center py-3 rounded-lg font-bold">ক্লায়েন্ট পোর্টাল</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section h-[550px] flex items-center justify-center text-center text-white">
+        <div class="px-4">
+            <h2 class="text-4xl md:text-6xl font-bold mb-4">গতির দুনিয়ায় আপনাকে স্বাগতম!</h2>
+            <p class="text-xl md:text-2xl mb-8 font-light">বাইজিদ অনলাইন দিচ্ছে বাফারলেস ইন্টারনেট এবং নিরবিচ্ছিন্ন সেবা।</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#packages" class="bg-yellow-500 hover:bg-yellow-600 text-black font-bold py-3 px-10 rounded-full text-lg shadow-lg transition">প্যাকেজ দেখুন</a>
+                <a href="tel:01XXXXXXXXX" class="bg-white hover:bg-gray-200 text-blue-900 font-bold py-3 px-10 rounded-full text-lg shadow-lg transition">কল করুন</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-12 speed-test-bg text-white shadow-inner">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
+            <div class="mb-6 md:mb-0 text-center md:text-left">
+                <h2 class="text-3xl font-bold mb-2">আপনার ইন্টারনেট স্পিড চেক করুন</h2>
+                <p class="text-blue-100 italic">সরাসরি সার্ভারের সাথে আপনার বর্তমান গতি পরীক্ষা করে দেখুন।</p>
+            </div>
+            <a href="https://fast.com" target="_blank" class="bg-white text-blue-900 font-black py-4 px-12 rounded-xl text-xl hover:bg-yellow-400 transition transform hover:scale-105 shadow-2xl">
+                🚀 স্পিড টেস্ট শুরু করুন
+            </a>
+        </div>
+    </section>
+
+   
+    <section id="packages" class="py-20 px-4 container mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold text-gray-800 mb-4">আমাদের সেরা প্যাকেজসমূহ</h2>
+            <div class="h-1.5 w-24 bg-blue-600 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-10">
+            <div class="bg-white p-8 rounded-2xl shadow-lg border-t-8 border-blue-400 text-center hover:shadow-2xl transition">
+                <h3 class="text-2xl font-bold text-blue-800">বেসিক</h3>
+                <div class="my-6">
+                    <span class="text-6xl font-black text-gray-800">১০</span> <span class="text-xl">Mbps</span>
+                </div>
+                <ul class="text-gray-500 space-y-3 mb-8 text-md border-t border-b py-6">
+                    <li>✔️ আনলিমিটেড ডেটা</li>
+                    <li>✔️ ফাইবার অপটিক কানেকশন</li>
+                    <li>✔️ ২৪/৭ সাপোর্ট</li>
+                </ul>
+                <p class="text-3xl font-bold text-blue-600 mb-6">৳৫০০ / মাস</p>
+                <button class="w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-blue-700 shadow-md">অর্ডার করুন</button>
+            </div>
+
+            <div class="bg-blue-900 rounded-3xl shadow-2xl p-8 transform scale-105 text-white text-center relative border-4 border-yellow-500">
+                <span class="absolute -top-4 left-1/2 -translate-x-1/2 bg-yellow-500 text-blue-900 px-6 py-1 rounded-full font-bold text-sm uppercase">জনপ্রিয়</span>
+                <h3 class="text-2xl font-bold">সিলভার</h3>
+                <div class="my-6">
+                    <span class="text-6xl font-black text-yellow-400">২০</span> <span class="text-xl text-white">Mbps</span>
+                </div>
+                <ul class="text-blue-100 space-y-3 mb-8 text-md border-t border-blue-800 py-6">
+                    <li>✔️ সুপার ফাস্ট স্ট্রিমিং</li>
+                    <li>✔️ বিডিএক্স কানেক্টিভিটি</li>
+                    <li>✔️ প্রিমিয়াম সাপোর্ট</li>
+                </ul>
+                <p class="text-3xl font-bold text-white mb-6">৳৮০০ / মাস</p>
+                <button class="w-full bg-yellow-500 text-blue-900 py-3 rounded-xl font-bold hover:bg-white transition shadow-lg">অর্ডার করুন</button>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl shadow-lg border-t-8 border-blue-400 text-center hover:shadow-2xl transition">
+                <h3 class="text-2xl font-bold text-blue-800">প্রিমিয়াম</h3>
+                <div class="my-6">
+                    <span class="text-6xl font-black text-gray-800">৫০</span> <span class="text-xl">Mbps</span>
+                </div>
+                <ul class="text-gray-500 space-y-3 mb-8 text-md border-t border-b py-6">
+                    <li>✔️ ৪কে স্ট্রিমিং সুবিধা</li>
+                    <li>✔️ লো পিং গেমিং</li>
+                    <li>✔️ ডেডিকেটেড আইপি</li>
+                </ul>
+                <p class="text-3xl font-bold text-blue-600 mb-6">৳১৫০০ / মাস</p>
+                <button class="w-full bg-blue-600 text-white py-3 rounded-xl font-bold hover:bg-blue-700 shadow-md">অর্ডার করুন</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="py-20 bg-white px-4">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-[#6d28d9] mb-4">আপনার কতটুকু স্পিড প্রয়োজন?</h2>
+                <p class="text-gray-600">আমাদের স্পিড ক্যালকুলেটর ব্যবহার করে জানুন।</p>
+            </div>
+            <div id="calc-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+            <div class="mt-10 flex flex-col md:flex-row justify-center items-center gap-4">
+                <button onclick="calculateSpeed()" class="bg-[#6d28d9] text-white px-12 py-3 rounded-xl font-bold hover:bg-purple-700 transition w-full md:w-auto">ক্যালকুলেট করুন</button>
+            </div>
+            <div id="result-box" class="hidden mt-8 p-6 bg-purple-50 border border-purple-200 rounded-xl text-center max-w-md mx-auto">
+                <p id="result-text" class="text-purple-800 font-bold text-lg"></p>
+            </div>
+        </div>
+    </section>
+
+<section id="services" class="py-20 bg-white px-4">
+
+        <div class="container mx-auto max-w-6xl text-center">
+
+            <h2 class="text-3xl md:text-4xl font-bold text-[#6d28d9] mb-16 uppercase">কেন আমাদের সার্ভিস ব্যবহার করবেন ?</h2>
+
+           
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <div class="bg-[#f3f4f6] p-6 rounded-2xl flex items-center gap-4 text-left group hover:shadow-md transition">
+
+                    <div class="text-4xl">🔌</div>
+
+                    <div>
+
+                        <h4 class="text-[#7c3aed] font-bold text-lg">ফাইবার কানেকশন</h4>
+
+                        <a href="#" class="text-gray-400 text-sm hover:text-purple-600">আরও জানুন ></a>
+
+                    </div>
+
+                </div>
+
+                <div class="bg-[#f3f4f6] p-6 rounded-2xl flex items-center gap-4 text-left group hover:shadow-md transition">
+
+                    <div class="text-4xl">📺</div>
+
+                    <div>
+
+                        <h4 class="text-[#7c3aed] font-bold text-lg">এফটিপি সার্ভার</h4>
+
+                        <a href="#" class="text-gray-400 text-sm hover:text-purple-600">আরও জানুন ></a>
+
+                    </div>
+
+                </div>
+
+                <div class="bg-[#f3f4f6] p-6 rounded-2xl flex items-center gap-4 text-left group hover:shadow-md transition">
+
+                    <div class="text-4xl">🎬</div>
+
+                    <div>
+
+                        <h4 class="text-[#7c3aed] font-bold text-lg">মুভি সার্ভার</h4>
+
+                        <a href="#" class="text-gray-400 text-sm hover:text-purple-600">আরও জানুন ></a>
+
+                    </div>
+
+                </div>
+
+                <div class="bg-[#f3f4f6] p-6 rounded-2xl flex items-center gap-4 text-left group hover:shadow-md transition">
+
+                    <div class="text-4xl">⚡</div>
+
+                    <div>
+
+                        <h4 class="text-[#7c3aed] font-bold text-lg">সুপার ফাস্ট স্পিড</h4>
+
+                        <a href="#" class="text-gray-400 text-sm hover:text-purple-600">আরও জানুন ></a>
+
+                    </div>
+
+                </div>
+
+                <div class="bg-[#f3f4f6] p-6 rounded-2xl flex items-center gap-4 text-left group hover:shadow-md transition">
+
+                    <div class="text-4xl">🎧</div>
+
+                    <div>
+
+                        <h4 class="text-[#7c3aed] font-bold text-lg">২৪ ঘণ্টা সাপোর্ট</h4>
+
+                        <a href="#" class="text-gray-400 text-sm hover:text-purple-600">আরও জানুন ></a>
+
+                    </div>
+
+                </div>
+
+                <div class="bg-[#f3f4f6] p-6 rounded-2xl flex items-center gap-4 text-left group hover:shadow-md transition">
+
+                    <div class="text-4xl">🏷️</div>
+
+                    <div>
+
+                        <h4 class="text-[#7c3aed] font-bold text-lg">বাজেট ফ্রেন্ডলি প্যাকেজ</h4>
+
+                        <a href="#" class="text-gray-400 text-sm hover:text-purple-600">আরও জানুন ></a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    
+    <section id="coverage" class="py-20 bg-white">
+
+        <div class="container mx-auto px-4">
+
+            <div class="text-center mb-16">
+
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">আমাদের কভারেজ এরিয়া</h2>
+
+                <p class="text-gray-600 max-w-2xl mx-auto">আমরা চট্টগ্রামের বিভিন্ন গুরুত্বপূর্ণ এলাকায় অত্যন্ত দক্ষতার সাথে নিরবিচ্ছিন্ন ইন্টারনেট সেবা প্রদান করছি। নিচের এলাকাগুলোতে আমাদের সংযোগ উপলব্ধ আছে:</p>
+
+                <div class="h-1.5 w-20 bg-blue-600 mx-auto rounded-full mt-4"></div>
+
+            </div>
+
+
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+
+                <div class="bg-blue-50 p-6 rounded-xl border-l-4 border-blue-600 hover:bg-blue-600 hover:text-white transition-all group">
+
+                    <h4 class="text-xl font-bold mb-2">বায়েজিদ</h4>
+
+                    <p class="text-sm opacity-80 group-hover:text-blue-100">পুরো এলাকা কভার্ড</p>
+
+                </div>
+
+                <div class="bg-blue-50 p-6 rounded-xl border-l-4 border-blue-600 hover:bg-blue-600 hover:text-white transition-all group">
+
+                    <h4 class="text-xl font-bold mb-2">অক্সিজেন</h4>
+
+                    <p class="text-sm opacity-80 group-hover:text-blue-100">মেইন রোড ও আবাসিক</p>
+
+                </div>
+
+                <div class="bg-blue-50 p-6 rounded-xl border-l-4 border-blue-600 hover:bg-blue-600 hover:text-white transition-all group">
+
+                    <h4 class="text-xl font-bold mb-2">শেরশাহ</h4>
+
+                    <p class="text-sm opacity-80 group-hover:text-blue-100">কলোনি ও মেইন রোড</p>
+
+                </div>
+
+                <div class="bg-blue-50 p-6 rounded-xl border-l-4 border-blue-600 hover:bg-blue-600 hover:text-white transition-all group">
+
+                    <h4 class="text-xl font-bold mb-2">টেক্সটাইল</h4>
+
+                    <p class="text-sm opacity-80 group-hover:text-blue-100">সকল গলি ও এলাকা</p>
+
+                </div>
+
+                 <div class="bg-blue-50 p-6 rounded-xl border-l-4 border-blue-600 hover:bg-blue-600 hover:text-white transition-all group">
+
+                    <h4 class="text-xl font-bold mb-2">শীতলঝর্ণা</h4>
+
+                    <p class="text-sm opacity-80 group-hover:text-blue-100">আবাসিক এলাকা</p>
+
+                </div>
+
+                <div class="bg-blue-50 p-6 rounded-xl border-l-4 border-blue-600 hover:bg-blue-600 hover:text-white transition-all group">
+
+                    <h4 class="text-xl font-bold mb-2">রৌফাবাদ</h4>
+
+                    <p class="text-sm opacity-80 group-hover:text-blue-100">পুরো এলাকা</p>
+
+                </div>
+
+                <div class="bg-blue-50 p-6 rounded-xl border-l-4 border-blue-600 hover:bg-blue-600 hover:text-white transition-all group">
+
+                    <h4 class="text-xl font-bold mb-2">আমিন জুট মিল</h4>
+
+                    <p class="text-sm opacity-80 group-hover:text-blue-100">সংলগ্ন সকল এলাকা</p>
+
+                </div>
+
+                <div class="bg-yellow-50 p-6 rounded-xl border-l-4 border-yellow-500">
+
+                    <h4 class="text-xl font-bold mb-2 text-yellow-700">আপনার এলাকা নেই?</h4>
+
+                    <p class="text-sm text-gray-600">আমাদের কল দিন আমরা দ্রুত আসছি!</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <section id="our-services" class="py-20 bg-gray-50 px-4">
+
+        <div class="container mx-auto max-w-6xl">
+
+            <div class="text-center mb-16">
+
+                <h2 class="text-3xl md:text-4xl font-bold text-[#6d28d9] mb-4">আমাদের সার্ভিস সমূহ</h2>
+
+            </div>
+
+
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-16">
+
+                <div class="bg-[#410078] text-white p-10 rounded-3xl relative overflow-hidden min-h-[300px] shadow-2xl">
+
+                    <div class="relative z-10">
+
+                        <div class="text-4xl mb-6">📡</div>
+
+                        <h3 class="text-xl font-bold mb-4 border-l-4 border-yellow-400 pl-3">নেটওয়ার্ক সল্যুশন</h3>
+
+                        <p class="text-sm opacity-90 leading-relaxed">বায়েজিদ অনলাইন LAN এবং WAN উভয় নেটওয়ার্ক সল্যুশন দিয়ে থাকে। আমাদের অভিজ্ঞ ইঞ্জিনিয়ারদের সাহায্যে, আমরা আপনাদের গ্রাহকদের জন্য সবচেয়ে ফাস্ট এবং সিকিউরড নেটওয়ার্ক নিশ্চিত করি।</p>
+
+                    </div>
+
+                    <span class="absolute bottom-[-10px] right-2 text-9xl font-black opacity-10 select-none">01</span>
+
+                </div>
+
+
+
+                <div class="bg-white p-10 rounded-3xl relative min-h-[300px] group shadow-sm">
+
+                    <div class="text-4xl mb-6">🌐</div>
+
+                    <h3 class="text-xl font-bold mb-4 border-l-4 border-yellow-400 pl-3 text-[#6d28d9]">ওয়েব ডিজাইন ও ডেভেলপমেন্ট</h3>
+
+                    <p class="text-sm text-gray-500 leading-relaxed">বায়েজিদ অনলাইন গ্রাহকদের চাহিদা মত কাস্টম ওয়েবসাইট ডিজাইন ও ডেভেলপ করে, আমাদের দক্ষ ডিজাইনার ও ডেভেলপার দ্বারা যেকোনো ডিজাইন অথবা ফিচারের ওয়েব সাইট আমরা তৈরি করে থাকি।</p>
+
+                    <span class="absolute bottom-[-10px] right-2 text-9xl font-black text-gray-50 select-none">02</span>
+
+                </div>
+
+
+
+                <div class="bg-white p-10 rounded-3xl relative min-h-[300px] shadow-sm">
+
+                    <div class="text-4xl mb-6">📹</div>
+
+                    <h3 class="text-xl font-bold mb-4 border-l-4 border-yellow-400 pl-3 text-[#6d28d9]">CCTV সল্যুশন</h3>
+
+                    <p class="text-sm text-gray-500 leading-relaxed">বায়েজিদ অনলাইন মাঝারি থেকে বড় ইন্ডাস্ট্রির জন্য সিসিটিভি সল্যুশন, ইন্সটলেশন, মেইনটেনেন্স সেবা দিয়ে থাকে। আপনার নিরাপত্তাকে অগ্রাধিকার দিয়ে আমরা প্রযুক্তির সর্বোচ্চ ব্যবহার নিশ্চিত করি।</p>
+
+                    <span class="absolute bottom-[-10px] right-2 text-9xl font-black text-gray-50 select-none">03</span>
+
+                </div>
+
+
+
+                <div class="bg-white p-10 rounded-3xl relative min-h-[300px] shadow-sm">
+
+                    <div class="text-4xl mb-6">🏠</div>
+
+                    <h3 class="text-xl font-bold mb-4 border-l-4 border-yellow-400 pl-3 text-[#6d28d9]">হাই স্পীড ইন্টারনেট</h3>
+
+                    <p class="text-sm text-gray-500 leading-relaxed">বায়েজিদ অনলাইন ২০০২ সাল থেকে চট্টগ্রামে হাই স্পীড এবং স্টেবল ইন্টারনেট সেবা দিয়ে আসছে, আমাদের ইন্টারনেটে ৯৯.৯৯% আপটাইমের নিশ্চয়তা পাবেন যা বাসাবাড়িতে ব্যবহারের জন্য আদর্শ।</p>
+
+                    <span class="absolute bottom-[-10px] right-2 text-9xl font-black text-gray-50 select-none">04</span>
+
+                </div>
+
+
+
+                <div class="bg-white p-10 rounded-3xl relative min-h-[300px] shadow-sm">
+
+                    <div class="text-4xl mb-6">💼</div>
+
+                    <h3 class="text-xl font-bold mb-4 border-l-4 border-yellow-400 pl-3 text-[#6d28d9]">বিজনেস সল্যুশন</h3>
+
+                    <p class="text-sm text-gray-500 leading-relaxed">বায়েজিদ অনলাইন সব ধরনের ব্যবসায়িক প্রতিষ্ঠানের জন্য বেস্ট সল্যুশন। আইটি ফার্ম, কল সেন্টার সহ নেটওয়ার্ক ডিমান্ডিং সব ধরনের বিজনেসের জন্য রিলায়েবল কানেকশন পাবেন শুধুমাত্র ডিডিএন ইন্টারনেটে।</p>
+
+                    <span class="absolute bottom-[-10px] right-2 text-9xl font-black text-gray-50 select-none">05</span>
+
+                </div>
+
+
+
+                <div class="bg-white p-10 rounded-3xl relative min-h-[300px] shadow-sm">
+
+                    <div class="text-4xl mb-6">🎮</div>
+
+                    <h3 class="text-xl font-bold mb-4 border-l-4 border-yellow-400 pl-3 text-[#6d28d9]">গেমিং ইন্টারনেট</h3>
+
+                    <p class="text-sm text-gray-500 leading-relaxed">বায়েজিদ অনলাইন গেমার দের জন্য গেমিং সল্যুশন দিয়ে থাকে। আমাদের লো ল্যাটেন্সি ইন্টারনেট দিবে লো ল্যাগ টাইম, স্মুথ গেম প্লে অভিজ্ঞতা। হাই স্পীড ক্যাশ সার্ভার সহ।</p>
+
+                    <span class="absolute bottom-[-10px] right-2 text-9xl font-black text-gray-50 select-none">06</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <footer id="contact" class="bg-[#0f172a] text-white pt-16 pb-8 px-4">
+
+    <div class="container mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 border-b border-gray-700 pb-12">
+
+       
+
+        <div class="space-y-4">
+
+            <h3 class="text-2xl font-bold text-yellow-400">বায়েজিদ অনলাইন</h3>
+
+            <p class="text-gray-400 text-sm leading-relaxed">
+
+                আমরা চট্টগ্রামের অন্যতম শীর্ষস্থানীয় ইন্টারনেট সেবা প্রদানকারী প্রতিষ্ঠান। আমাদের লক্ষ্য গ্রাহকদের সাশ্রয়ী মূল্যে সর্বোচ্চ গতির ফাইবার অপটিক ইন্টারনেট নিশ্চিত করা।
+
+            </p>
+
+            <div class="flex space-x-4 pt-2">
+
+                <a href="#" class="w-10 h-10 bg-blue-600 flex items-center justify-center rounded-full hover:bg-yellow-500 transition"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+
+                <a href="#" class="w-10 h-10 bg-red-600 flex items-center justify-center rounded-full hover:bg-yellow-500 transition"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+
+            </div>
+
+        </div>
+
+
+
+        <div>
+
+            <h4 class="text-lg font-bold mb-6 border-l-4 border-yellow-500 pl-3">প্রয়োজনীয় লিঙ্ক</h4>
+
+            <ul class="space-y-3 text-gray-400">
+
+                <li><a href="#" class="hover:text-yellow-400 transition">প্যাকেজসমূহ</a></li>
+
+                <li><a href="#" class="hover:text-yellow-400 transition">বিল পেমেন্ট</a></li>
+
+                <li><a href="#" class="hover:text-yellow-400 transition">সেলফ কেয়ার পোর্টাল</a></li>
+
+                <li><a href="#" class="hover:text-yellow-400 transition">স্পিড টেস্ট</a></li>
+
+            </ul>
+
+        </div>
+
+
+
+        <div>
+
+            <h4 class="text-lg font-bold mb-6 border-l-4 border-yellow-500 pl-3">যোগাযোগ</h4>
+
+            <ul class="space-y-4 text-gray-400">
+
+                <li class="flex items-start gap-3">
+
+                    <span class="text-yellow-500">📍</span>
+
+                    <span>অক্সিজেন মোড়, বায়েজিদ বোস্তামী, চট্টগ্রাম</span>
+
+                </li>
+
+                <li class="flex items-center gap-3">
+
+                    <span class="text-yellow-500">📞</span>
+
+                    <span>০১XXX-XXXXXX</span>
+
+                </li>
+
+                <li class="flex items-center gap-3">
+
+                    <span class="text-yellow-500">📧</span>
+
+                    <span>support@baizid.net</span>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+
+
+        <div>
+
+            <h4 class="text-lg font-bold mb-6 border-l-4 border-yellow-500 pl-3">মেসেজ দিন</h4>
+
+            <form class="space-y-3">
+
+                <input type="text" placeholder="মোবাইল নম্বর" class="w-full p-3 bg-gray-800 border border-gray-700 rounded-lg focus:outline-none focus:border-yellow-500 text-sm">
+
+                <textarea placeholder="আপনার এলাকা বা প্রশ্ন" class="w-full p-3 bg-gray-800 border border-gray-700 rounded-lg h-20 focus:outline-none focus:border-yellow-500 text-sm"></textarea>
+
+                <button class="w-full bg-yellow-500 text-blue-900 font-bold py-2 rounded-lg hover:bg-white transition">পাঠিয়ে দিন</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+
+    <div class="container mx-auto mt-8 flex flex-col md:flex-row justify-between items-center text-gray-500 text-sm">
+
+        <p>© ২০২৬ বায়েজিদ অনলাইন | সর্বস্বত্ব সংরক্ষিত।</p>
+
+        <div class="flex space-x-6 mt-4 md:mt-0">
+
+            <a href="#" class="hover:text-white">প্রাইভেসি পলিসি</a>
+
+            <a href="#" class="hover:text-white">শর্তাবলী</a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
